@@ -1,0 +1,28 @@
+# varibale values
+
+vpc_cidr_block = "10.0.0.0/16"
+vpc_tenancy = "default"
+vpc_tag = "harshith-vpc"
+pub_subnet_cidr_block = "10.0.1.0/24"
+pub_subent_tag = "public subnet"
+pvt_subnet_cidr_block = "10.0.2.0/24"
+pvt_tag = "private subnet"
+IGW = "h-igw"
+public_route_cidr = "0.0.0.0/0"
+public_route_tag = "h-public"
+private_route_cidr = "0.0.0.0/0"
+private_route_tag = "h-private"
+eip = "h-eip"
+NAT = "h- NAT"
+Key_name = "h-key"
+public-key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQL7rPVMRSjq/GE69t83hgbMYDXpPw/hXvxexZlfyErcvaOlLOkP0D3c40Rgx5WiVhqLT/tyjLRjvq/l4SLOtxF6ykaUkJUb/DOg8VTuT02qlX0Nb/fLs4/LKA0TPFtXqiiDkHpr3S7/zR98fwPEwV5CJrH0fIgfg8IeGItOuelpryRbuSILN44fcrWp5fq+OKNBgNZC+xWCT01dAiin5W7fGQ5l7uP5JxsPe7hGrrr8HA7E5jRxm4P1ISX1c7dkxoT4slo0EY3IiVWNLOfZ4w8I2w3cOEEVdZ04vsOyTquXgSijxbn3ZxiGwJccU6rvD5eAY+6+SK1gwZRcARM20CIovihp/l5rf1gXe8mprEaAJtemu6G2bn/RoGYLWSLrJtTP9gvO7TV3LbpAGqtZkZ2zJEY1ayeccbn5xFd+Q5D7iCi56E+uchg3Qr0vHeTl4T3OrvMDTtFsP390b/j4BO/lYL6esQdu0s9Ch00Hn89lQvKvNRMLWgJ0oGN5rYgzOXEFdgYlEl3rke5F9s9+M6d7p3BrvmwvnjL74B69ZZs2j7vWayyKpSwCNH2fhNa7UkpP3ozLg/ePgX/AypJeRIAb/MGeixtTCW9XFY0RAlYhHBUuDp9qs31qbiMbmLo+6RWaFOsc6jmiqCG9Lf4rGS5vF97oN0YCZiLY+OlMuKhB7w== harshith reddy@DESKTOP-JIKU976"
+Security_group_name = "h-sg"
+Security_group_tag_name = "allow_tls"
+pub_ami_id = "ami-0ecb62995f68bb549"
+Pub_instance_type = "t2.micro"
+pub_associate_public_ip_address = true
+pub_EC2_name = "Harshith"
+pvt_ami_id = "ami-0ecb62995f68bb549"
+Pvt_instance_type = "t2.micro"
+pvt_associate_public_ip_address = false
+pvt_EC2_name = "Harshith-pvt"
