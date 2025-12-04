@@ -39,7 +39,7 @@ module "NAT" {
     source = "./modules/NAT"
     vpc_input = module.vpc.vpc_output
     eip_input = module.eip.EIP_output
-    pub_sub_input = module.subnets.pub_subnet_id_output
+    pub_sub_input = module.subnets.pub_subnet_id_out
     NAT = var.NAT
 
 }
@@ -49,11 +49,11 @@ module "Route-Table" {
     source = "./modules/Route-Tables"
     vpc_input = module.vpc.vpc_output
     IGW_input = module.IGW.IGW_output
-    public_sub_input = module.subnets.pub_subnet_id_output
+    public_sub_input = module.subnets.pub_subnet_id_out
     public_route_cidr = var.public_route_cidr
     public_route_tag = var.public_route_tag
     NAT_input = module.NAT.NAT_output
-    private_sub_input = module.subnets.pvt_subnet_id_output
+    private_sub_input = module.subnets.pvt_subnet_id_out
     private_route_cidr = var.private_route_cidr
     private_route_tag = var.private_route_tag
 }
@@ -82,7 +82,7 @@ module "ec2-instance" {
     pub_ami_id = var.pub_ami_id
     Pub_instance_type = var.Pub_instance_type
     SG_input = [module.security_group.SG_output]
-    pub_sub_input = module.subnets.pub_subnet_id_output
+    pub_sub = module.subnets.pub_subnet_id_out
     pub_associate_public_ip_address = var.pub_associate_public_ip_address
     pub_EC2_name = var.pub_EC2_name
     Key_pair_input = module.key-pair.Key_Pair_output
@@ -90,5 +90,5 @@ module "ec2-instance" {
     Pvt_instance_type = var.Pvt_instance_type
     pvt_associate_public_ip_address = var.pvt_associate_public_ip_address
     pvt_EC2_name = var.pvt_EC2_name
-    pvt_sub_input = module.subnets.pvt_subnet_id_output
+    pvt_sub = module.subnets.pvt_subnet_id_out
 }

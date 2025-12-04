@@ -12,7 +12,7 @@ variable "SG_input" {
     type = list(string)
 }
 
-variable "pub_sub_input" {
+variable "pub_sub" {
 }
 
 variable "pub_associate_public_ip_address" {
@@ -50,5 +50,5 @@ variable "pvt_EC2_name" {
     type = string
 }
 
-variable "pvt_sub_input" {
+variable "pvt_sub" {
 }
