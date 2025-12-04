@@ -58,7 +58,7 @@ variable "public_route_tag" {
     type = string
 }
 
-# Public Route Table varibales
+# Private Route Table varibales
 
 variable "private_route_cidr" {
     description = "private-route-table-cidr"
